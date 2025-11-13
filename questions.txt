@@ -1,0 +1,4 @@
+What is the capital of France?|Paris|London|Berlin|Madrid|1
+Which data structure uses FIFO?|Stack|Queue|Tree|Graph|2
+Which keyword is used to inherit a class in Java?|extends|implements|inherits|this|1
+Which company developed Java?|Microsoft|Apple|Sun Microsystems|Google|3
